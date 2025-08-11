@@ -32,6 +32,7 @@
     border-radius: 9999px;
     border: none;
     background-color: #ffffff;
+ 
     color: #333333;
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
     font-size: 0.875rem;
@@ -46,6 +47,7 @@
   styleEl.textContent = css;
   document.head.appendChild(styleEl);
 
+  
   function slugify(str) {
     return str
       .toLowerCase()
